@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Club extends Model
 {
-    protected $fillable = ['name', 'logo', 'address', 'ground_name'];
+    protected $fillable = ['name', 'address', 'ground_name'];
 
     /**
      * Get all of the comments for the Club
