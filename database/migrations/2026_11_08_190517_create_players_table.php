@@ -13,9 +13,9 @@ return new class extends Migration
     {
         Schema::create('players', function (Blueprint $table) {
             $table->id();
-            $table->text('name');
+            $table->string('name');
             $table->date('birthDate')->nullable();
-            $table->text('position');
+            $table->string('position');
             $table->foreignId('team_id')->constrained('team');
             $table->integer('shirt_number');
             $table->timestamps();
