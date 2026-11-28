@@ -8,7 +8,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Game extends Model
 {
-    protected $fillable = ['league_id', 'home_team_id', 'away_team_id', 'date', 'result'];
+    protected $fillable = ['league_id', 'home_team_id', 'away_team_id', 'date_time', 'home_score', 'away_score'];
 
     public function homeTeam(): BelongsTo
     {
