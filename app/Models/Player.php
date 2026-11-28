@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Player extends Model
 {
-    protected $fillable = ['name', 'birthdate', 'position', 'image', 'team_id'];
+    protected $fillable = ['name', 'birthdate', 'position', 'team_id', 'shirt_number'];
 
     public function team(): BelongsTo
     {
