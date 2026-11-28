@@ -7,7 +7,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class League extends Model
 {
-    protected $fillable = ['level', 'region'];
+    protected $fillable = ['name', 'region'];
 
     public function games(): HasMany
     {
