@@ -15,7 +15,7 @@ return new class extends Migration
             $table->id();
             $table->string('name');
             $table->string('formation');
-            $table->foreignId('club_id')->constrained('clubs', 'id');
+            // $table->foreignId('club_id')->constrained('clubs', 'id');
             $table->timestamps();
         });
     }

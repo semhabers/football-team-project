@@ -14,9 +14,9 @@ return new class extends Migration
         Schema::create('games', function (Blueprint $table) {
             $table->id();
             $table->date('date_time');
-            $table->foreignId('league_id')->constrained('leagues', 'id');
-            $table->foreignId('home_team_id')->constrained('teams', 'id');
-            $table->foreignId('away_team_id')->constrained('teams', 'id');
+            // $table->foreignId('league_id')->constrained('leagues', 'id');
+            // $table->foreignId('home_team_id')->constrained('teams', 'id');
+            // $table->foreignId('away_team_id')->constrained('teams', 'id');
             $table->tinyInteger('home_score');
             $table->tinyInteger('away_score');
             $table->timestamps();

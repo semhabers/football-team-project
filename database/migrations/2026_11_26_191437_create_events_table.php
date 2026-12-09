@@ -15,9 +15,9 @@ return new class extends Migration
         Schema::create('events', function (Blueprint $table) {
             $table->id();
             $table->tinyInteger('minute');
-            $table->foreignId('game_id')->constrained('games', 'id');
+            // $table->foreignId('game_id')->constrained('games', 'id');
             $table->enum('event_type', EventType::cases());
-            $table->foreignId('player_id')->constrained('players', 'id');
+            // $table->foreignId('player_id')->constrained('players', 'id');
             $table->timestamps();
         });
     }

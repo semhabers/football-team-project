@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('name');
             $table->date('birthDate')->nullable();
             $table->string('position');
-            $table->foreignId('team_id')->constrained('teams', 'id');
+            // $table->foreignId('team_id')->constrained('teams', 'id');
             $table->integer('shirt_number');
             $table->timestamps();
         });
