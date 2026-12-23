@@ -34,7 +34,7 @@ class ClubController extends Controller
         (new StoreClub)->handle($request);
 
         // return response(200);
-        return to_route('dashboard/clubs/index');
+        return to_route('clubs.index');
     }
 
     /**
