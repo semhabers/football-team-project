@@ -4,6 +4,8 @@ namespace App\Http\Controllers;
 
 use App\Actions\Club\StoreClub;
 use App\Http\Requests\StoreClubRequest;
+use App\Models\Club;
+use App\Models\Team;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
 
@@ -14,7 +16,8 @@ class ClubController extends Controller
      */
     public function index()
     {
-        return Inertia::render('dashboard/clubs/index');
+        $clubs = Club::with('teams')->paginate(30);
+        return Inertia::render('dashboard/clubs/index', ['clubs' => Inertia::scroll($clubs)]);
     }
 
     /**
@@ -40,9 +43,9 @@ class ClubController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(string $id)
+    public function show(Club $club)
     {
-        //
+        return Inertia::render('dashboard/clubs/show', $club);
     }
 
     /**
