@@ -14,7 +14,7 @@ class Club extends Model
      *
      * @return HasMany<Team>
      */
-    protected function teams(): HasMany
+    public function teams(): HasMany
     {
         return $this->hasMany(Team::class);
     }
