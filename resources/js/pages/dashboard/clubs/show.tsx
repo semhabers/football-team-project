@@ -3,7 +3,6 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Club } from '@/types/interfaces/club';
 import { Link } from '@inertiajs/react';
-// import { Link } from 'lucide-react';
 
 export default function Show({ club }: { club: Club }) {
     const details = [
