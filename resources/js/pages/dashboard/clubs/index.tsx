@@ -1,6 +1,5 @@
 import ClubController from '@/actions/App/Http/Controllers/ClubController';
 import { Button } from '@/components/ui/button';
-import { Card } from '@/components/ui/card';
 import { index, show } from '@/routes/clubs';
 import { Club } from '@/types/interfaces/club';
 import { InfiniteScroll, Link, router } from '@inertiajs/react';
