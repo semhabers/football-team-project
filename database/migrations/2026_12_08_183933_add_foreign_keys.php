@@ -11,21 +11,21 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::table('players', function(Blueprint $table){
+        Schema::table('players', function (Blueprint $table) {
             $table->foreignId('team_id')->constrained('teams', 'id');
         });
 
-        Schema::table('teams', function(Blueprint $table){
+        Schema::table('teams', function (Blueprint $table) {
             $table->foreignId('club_id')->constrained('clubs', 'id');
         });
 
-        Schema::table('games', function(Blueprint $table){
+        Schema::table('games', function (Blueprint $table) {
             $table->foreignId('league_id')->constrained('leagues', 'id');
             $table->foreignId('home_team_id')->constrained('teams', 'id');
             $table->foreignId('away_team_id')->constrained('teams', 'id');
         });
 
-        Schema::table('events', function(Blueprint $table){
+        Schema::table('events', function (Blueprint $table) {
             $table->foreignId('game_id')->constrained('games', 'id');
             $table->foreignId('player_id')->constrained('players', 'id');
         });

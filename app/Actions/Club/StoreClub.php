@@ -5,7 +5,8 @@ namespace App\Actions\Club;
 use App\Http\Requests\StoreClubRequest;
 use App\Models\Club;
 
-class StoreClub {
+class StoreClub
+{
     public function handle(StoreClubRequest $request)
     {
         $data = $request->validated();
