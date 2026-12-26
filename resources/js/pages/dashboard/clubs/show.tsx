@@ -1,11 +1,5 @@
-import { Club } from "@/types/interfaces/club";
+import { Club } from '@/types/interfaces/club';
 
-export default function Show({
-    club,
-}: {
-    club: Club;
-}) {
-    return (
-        <div>club: {club.name}</div>
-    );
+export default function Show({ club }: { club: Club }) {
+    return <div>club: {club.name}</div>;
 }

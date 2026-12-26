@@ -47,18 +47,18 @@ services:
         networks:
             - sail
         depends_on:
-             mariadb:
+            mariadb:
                 condition: service_healthy
         restart: unless-stopped
     phpmyadmin:
-      image: 'phpmyadmin:latest'
-      ports:
-          - '8081:80'
-      networks:
-          - sail
-      environment:
-          - PMA_ARBITRARY=1
-          - UPLOAD_LIMIT=500M
+        image: 'phpmyadmin:latest'
+        ports:
+            - '8081:80'
+        networks:
+            - sail
+        environment:
+            - PMA_ARBITRARY=1
+            - UPLOAD_LIMIT=500M
 networks:
     sail:
         driver: bridge
