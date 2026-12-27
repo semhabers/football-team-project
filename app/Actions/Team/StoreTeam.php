@@ -1,12 +1,13 @@
 <?php
+
 namespace App\Actions\Team;
 
 use App\Http\Requests\StoreTeamRequest;
 use App\Models\Club;
 use App\Models\Team;
 
-
-class StoreTeam {
+class StoreTeam
+{
     public function handle(StoreTeamRequest $request, Club $club)
     {
         $data = $request->validated();

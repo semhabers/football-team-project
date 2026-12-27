@@ -12,8 +12,8 @@ export default function Show({ club }: { club: Club }) {
     ];
 
     const openTeam = (teamId: number) => {
-        router.visit(show([club.id, teamId]))
-    }
+        router.visit(show([club.id, teamId]));
+    };
 
     return (
         <div className="grid items-start gap-6 p-4 md:p-6 lg:grid-cols-3">
@@ -54,14 +54,18 @@ export default function Show({ club }: { club: Club }) {
                         <div>geen teams gevonden</div>
                     ) : (
                         <dl className="gap-x-5 gap-y-6 lg:grid-cols-1 xl:grid-cols-2">
-                        {club.teams.map((team) => (
-                            <div key={team.id} className="min-w-0 space-y-1" onClick={() => openTeam(team.id)}>
-                                <dd className="text-md font-medium break-words tabular-nums">
-                                    {club.name} - {team.name}
-                                </dd>
-                            </div>
-                        ))}
-                    </dl>
+                            {club.teams.map((team) => (
+                                <div
+                                    key={team.id}
+                                    className="min-w-0 space-y-1"
+                                    onClick={() => openTeam(team.id)}
+                                >
+                                    <dd className="text-md font-medium break-words tabular-nums">
+                                        {club.name} - {team.name}
+                                    </dd>
+                                </div>
+                            ))}
+                        </dl>
                     )}
                 </CardContent>
             </Card>

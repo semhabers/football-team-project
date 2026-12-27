@@ -8,10 +8,9 @@ import { create, store } from '@/routes/teams';
 import { Card, CardContent } from '@/components/ui/card';
 import { Club } from '@/types/interfaces/club';
 
-export default function Create({ club }: { club: Club })
-{
-    console.log("club", club);
-     return (
+export default function Create({ club }: { club: Club }) {
+    console.log('club', club);
+    return (
         <>
             <Head title="Teams formulier" />
 
@@ -48,7 +47,9 @@ export default function Create({ club }: { club: Club })
                                         </div>
 
                                         <div className="grid gap-2">
-                                            <Label htmlFor="name">Formatie</Label>
+                                            <Label htmlFor="name">
+                                                Formatie
+                                            </Label>
                                             <Input
                                                 id="formation"
                                                 type="text"

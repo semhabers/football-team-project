@@ -11,7 +11,7 @@ Route::middleware(['auth', 'verified'])->prefix('dashboard')->group(function () 
 
     Route::resource('clubs', ClubController::class);
 
-    Route::prefix('clubs/{club}')->group(function(){
+    Route::prefix('clubs/{club}')->group(function () {
         Route::resource('teams', TeamController::class);
     });
 });

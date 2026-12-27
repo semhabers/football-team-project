@@ -2,9 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Actions\Club\StoreClub;
 use App\Actions\Team\StoreTeam;
-use App\Http\Requests\StoreClubRequest;
 use App\Http\Requests\StoreTeamRequest;
 use App\Models\Club;
 use App\Models\Team;
@@ -45,6 +43,7 @@ class TeamController extends Controller
     public function show(Club $club, Team $team)
     {
         $team = $team->with(['players', 'club']);
+
         return Inertia::render('dashboard/clubs/teams/show', ['team' => $team]);
     }
 
