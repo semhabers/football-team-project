@@ -34,6 +34,7 @@ import { useInitials } from '@/hooks/use-initials';
 import { cn, toUrl } from '@/lib/utils';
 import { dashboard } from '@/routes';
 import type { BreadcrumbItem, NavItem } from '@/types';
+import clubs from '@/routes/clubs';
 
 type Props = {
     breadcrumbs?: BreadcrumbItem[];
@@ -45,6 +46,10 @@ const mainNavItems: NavItem[] = [
         href: dashboard(),
         icon: LayoutGrid,
     },
+    {
+        title: 'Clubs',
+        href: clubs.index()
+    }
 ];
 
 const rightNavItems: NavItem[] = [

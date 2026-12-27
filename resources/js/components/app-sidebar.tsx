@@ -15,6 +15,7 @@ import {
 } from '@/components/ui/sidebar';
 import { dashboard } from '@/routes';
 import type { NavItem } from '@/types';
+import clubs from '@/routes/clubs';
 
 const mainNavItems: NavItem[] = [
     {
@@ -22,6 +23,10 @@ const mainNavItems: NavItem[] = [
         href: dashboard(),
         icon: LayoutGrid,
     },
+        {
+        title: 'Clubs',
+        href: clubs.index()
+    }
 ];
 
 const footerNavItems: NavItem[] = [
