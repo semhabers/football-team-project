@@ -7,6 +7,7 @@ use App\Actions\Team\StoreTeam;
 use App\Http\Requests\StoreClubRequest;
 use App\Http\Requests\StoreTeamRequest;
 use App\Models\Club;
+use App\Models\Team;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
 
@@ -41,9 +42,10 @@ class TeamController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(string $id)
+    public function show(Club $club, Team $team)
     {
-        //
+        $team = $team->with(['players', 'club']);
+        return Inertia::render('dashboard/clubs/teams/show', ['team' => $team]);
     }
 
     /**
