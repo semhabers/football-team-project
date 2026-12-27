@@ -6,8 +6,10 @@ use App\Actions\Team\StoreTeam;
 use App\Http\Requests\StoreTeamRequest;
 use App\Models\Club;
 use App\Models\Team;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
+use Inertia\Response;
 
 class TeamController extends Controller
 {
@@ -22,7 +24,7 @@ class TeamController extends Controller
     /**
      * Show the form for creating a new resource.
      */
-    public function create(Club $club)
+    public function create(Club $club): Response
     {
         return Inertia::render('dashboard/clubs/teams/create', ['club' => $club]);
     }
@@ -30,7 +32,7 @@ class TeamController extends Controller
     /**
      * Store a newly created resource in storage.
      */
-    public function store(StoreTeamRequest $request, Club $club)
+    public function store(StoreTeamRequest $request, Club $club): RedirectResponse
     {
         (new StoreTeam)->handle($request, $club);
 
@@ -40,7 +42,7 @@ class TeamController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Club $club, Team $team)
+    public function show(Club $club, Team $team): Response
     {
         $team = $team->with(['players', 'club']);
 

@@ -9,6 +9,7 @@ class League extends Model
 {
     protected $fillable = ['name', 'region'];
 
+    /** @return HasMany<Game, $this> */
     public function games(): HasMany
     {
         return $this->hasMany(Game::class);

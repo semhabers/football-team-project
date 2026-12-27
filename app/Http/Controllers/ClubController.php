@@ -5,15 +5,17 @@ namespace App\Http\Controllers;
 use App\Actions\Club\StoreClub;
 use App\Http\Requests\StoreClubRequest;
 use App\Models\Club;
+use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
+use Inertia\Response;
 
 class ClubController extends Controller
 {
     /**
      * Display a listing of the resource.
      */
-    public function index()
+    public function index(): Response
     {
         $clubs = Club::with('teams')->paginate(30);
 
@@ -23,7 +25,7 @@ class ClubController extends Controller
     /**
      * Show the form for creating a new resource.
      */
-    public function create()
+    public function create(): Response
     {
         return Inertia::render('dashboard/clubs/create');
     }
@@ -31,7 +33,7 @@ class ClubController extends Controller
     /**
      * Store a newly created resource in storage.
      */
-    public function store(StoreClubRequest $request)
+    public function store(StoreClubRequest $request): RedirectResponse
     {
         // dd($request);
         (new StoreClub)->handle($request);
@@ -43,7 +45,7 @@ class ClubController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(Club $club)
+    public function show(Club $club): Response
     {
         $club = $club->with('teams')->firstOrFail();
 

@@ -12,7 +12,7 @@ class Club extends Model
     /**
      * Get all of the comments for the Club
      *
-     * @return HasMany<Team>
+     * @return HasMany<Team, $this>
      */
     public function teams(): HasMany
     {

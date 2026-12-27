@@ -7,7 +7,7 @@ use App\Models\Club;
 
 class StoreClub
 {
-    public function handle(StoreClubRequest $request)
+    public function handle(StoreClubRequest $request): Club
     {
         $data = $request->validated();
 

@@ -8,7 +8,7 @@ use App\Models\Team;
 
 class StoreTeam
 {
-    public function handle(StoreTeamRequest $request, Club $club)
+    public function handle(StoreTeamRequest $request, Club $club): Team
     {
         $data = $request->validated();
 
