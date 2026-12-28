@@ -23,10 +23,10 @@ const mainNavItems: NavItem[] = [
         href: dashboard(),
         icon: LayoutGrid,
     },
-        {
+    {
         title: 'Clubs',
-        href: clubs.index()
-    }
+        href: clubs.index(),
+    },
 ];
 
 const footerNavItems: NavItem[] = [

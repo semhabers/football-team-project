@@ -44,7 +44,7 @@ class TeamController extends Controller
      */
     public function show(Club $club, Team $team): Response
     {
-        $team = $team->with(['players', 'club']);
+        $team = $team->with(['players', 'club'])->firstOrFail();
 
         return Inertia::render('dashboard/clubs/teams/show', ['team' => $team]);
     }

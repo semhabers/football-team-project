@@ -1,7 +1,7 @@
 import TeamController from '@/actions/App/Http/Controllers/TeamController';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader } from '@/components/ui/card';
-import { show } from '@/routes/teams';
+import { show } from '@/routes/clubs/teams';
 import { Club } from '@/types/interfaces/club';
 import { Link, router } from '@inertiajs/react';
 

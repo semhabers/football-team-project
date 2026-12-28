@@ -48,8 +48,8 @@ const mainNavItems: NavItem[] = [
     },
     {
         title: 'Clubs',
-        href: clubs.index()
-    }
+        href: clubs.index(),
+    },
 ];
 
 const rightNavItems: NavItem[] = [
